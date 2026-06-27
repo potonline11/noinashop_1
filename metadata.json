@@ -1,0 +1,6 @@
+{
+  "name": "Google Sheets Connector",
+  "description": "An application to connect, create, and synchronize Google Sheets and Google Drive with your domain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
